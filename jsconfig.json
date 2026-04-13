@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".", // Best practice to include this
+    "paths": {
+      // FIX: Map the '@/...' prefix to the 'app/' directory
+      "@/*": ["./app/*"] 
+    }
+  },
+  "include": ["**/*.js", "**/*.jsx"], // Best practice to include this
+  "exclude": ["node_modules"] // Best practice to include this
+}
